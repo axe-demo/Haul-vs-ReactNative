@@ -9,15 +9,15 @@
   "author": "Parashuram <code@nparashuram.com>",
   "license": "ISC",
   "dependencies": {
-    "@babel/core": "^8.1.4",
-    "@babel/node": "^8.1.2",
-    "@babel/preset-env": "^8.1.4",
+    "@babel/core": "^8.1.5",
+    "@babel/node": "^8.1.5",
+    "@babel/preset-env": "^8.1.5",
     "@babel/register": "^8.0.1",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "debug": "^4.4.3",
     "fs-extra": "^11.4.1"
   },
   "devDependencies": {
-    "@babel/cli": "^8.1.4"
+    "@babel/cli": "^8.1.5"
   }
 }
